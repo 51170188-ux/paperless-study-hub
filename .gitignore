@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+.env*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+/work/
+/outputs/
+Paperless-*.json
+Paperless-*.zip
+study-apps*.json

@@ -1,0 +1,57 @@
+name: 缺陷报告
+description: 报告可复现的问题
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: 请使用演示数据。不要上传真实备份、私人笔记、文件或含凭证的链接。
+  - type: dropdown
+    id: module
+    attributes:
+      label: 出现问题的模块
+      options:
+        - 首页与导航
+        - 工作台与 PDF
+        - 记忆卡
+        - 计划与顺延
+        - 学习应用与专注
+        - 提醒
+        - 备份与恢复
+        - 离线与部署
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 系统、浏览器与版本
+      description: 涉及时间时请注明本地时区
+    validations:
+      required: true
+  - type: checkboxes
+    id: context
+    attributes:
+      label: 使用环境
+      options:
+        - label: 已安装的 PWA
+        - label: 离线状态
+        - label: 标签页处于后台或设备刚刚唤醒
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请从最小示例开始，按顺序描述操作
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果及已脱敏的提示信息
+    validations:
+      required: true
